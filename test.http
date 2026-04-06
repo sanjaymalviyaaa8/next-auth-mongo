@@ -1,0 +1,48 @@
+# Signup........................................................
+# POST http://localhost:3000/api/users/signup
+# content-type: application/json
+
+# {
+#   "username": "one",
+#   "email": "one@demo.com",
+#   "password": "123456"
+# }
+
+
+# Verify Email........................................................
+# POST http://localhost:3000/api/users/verifyemail
+# content-type: application/json
+
+# {
+#   "token": "$2b$10$iS/xDXEYmYfohevBDL51IOTyROAfMsO8ua.kcLlm1M5m/T5aKWWdS"
+# }
+
+
+# Login........................................................
+# POST http://localhost:3000/api/users/login
+# content-type: application/json
+
+# {
+#   "email": "one@demo.com",
+#   "password": "123456"
+# }
+
+
+# Profile Data........................................................
+# GET http://localhost:3000/api/users/me
+# content-type: application/json
+
+# {
+#   "email": "one@demo.com",
+#   "password": "123456"
+# }
+
+
+# Logout........................................................
+GET http://localhost:3000/api/users/logout
+content-type: application/json
+
+{
+  "email": "one@demo.com",
+  "password": "123456"
+}
